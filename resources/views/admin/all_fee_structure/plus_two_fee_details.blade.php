@@ -1,0 +1,81 @@
+@extends('admin.layout.layout')
+
+@section('content')
+    <section class="content home">
+
+        <div class="block-header">
+            <div class="row clearfix">
+                <div class="col-lg-7 col-md-6 col-sm-12">
+                    <h2>Fee Items List</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="card shadow">
+            <div class="body p-4">
+
+                <h4 class="mb-3">All +2 Fee Structure Items</h4>
+
+                <div class="container">
+                    <div class="card shadow">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="mb-0">Fee Structure Details</h5>
+                        </div>
+
+                        <div class="card-body">
+                            <table class="table table-bordered">
+                                <tr>
+                                    <th>Course Name</th>
+                                    <td>{{ $plus_two_fee_detail->course->name }}</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Annual Fee</th>
+                                    <td>₹ {{ number_format($plus_two_fee_detail->anual_fee) }}</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Id Card Fee</th>
+                                    <td>₹ {{ number_format($plus_two_fee_detail->id_card) }}</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Exam Fee</th>
+                                    <td>₹ {{ number_format($plus_two_fee_detail->exam_fee) }}</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Certificate Fee</th>
+                                    <td>₹ {{ number_format($plus_two_fee_detail->certificate_fee) }}</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Re- Admission Fee</th>
+                                    <td>₹ {{ number_format($plus_two_fee_detail->re_admission_fee) }}</td>
+                                </tr>
+
+
+                                 <tr>
+                                    <th>Form Fill Up Fee</th>
+                                    <td>₹ {{ number_format($plus_two_fee_detail->form_fill_up_fee) }}</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Hostel Fee</th>
+                                    <td>₹ {{ number_format($plus_two_fee_detail->hostel_fee) }}</td>
+                                </tr>
+
+
+                                <tr>
+                                    <th>Created At</th>
+                                    <td>{{ $plus_two_fee_detail->created_at->format('d M Y') }}</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+        </div>
+    </div>
+</section>
+@endsection
